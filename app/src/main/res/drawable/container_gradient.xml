@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- DEGRADE -->
+
+    <gradient
+        android:startColor="#0A1630"
+        android:centerColor="#12264F"
+        android:endColor="#0A1630"
+        android:angle="90"/>
+
+    <!-- BORDAS -->
+
+    <corners
+        android:radius="1dp"/>
+
+</shape>

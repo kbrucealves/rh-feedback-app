@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/assessment"
+    android:scrollbars="none"
+    android:background="#08111F">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="0dp">
+
+        <!-- TOPO -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="@drawable/container_gradient"
+            android:padding="16dp">
+
+            <ImageButton
+                android:id="@+id/btnVoltarAvaliacao"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="@android:color/transparent"
+                android:src="@drawable/arrowback_myhistory"/>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Avaliação Periódica"
+                android:textColor="#FFFFFF"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:layout_marginEnd="40dp"/>
+
+        </LinearLayout>
+
+        <!-- PERGUNTA 1 -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. Como você avalia seu nível de energia ao final do expediente hoje?"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:background="@drawable/timeline_gradient2"
+            android:padding="16dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"/>
+
+        <RadioGroup
+            android:id="@+id/rgPergunta1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/p1_op1"
+                android:text="Muito baixo"
+                android:textColor="#FFFFFF"/>
+
+            <RadioButton
+                android:id="@+id/p1_op2"
+                android:text="Baixo"
+                android:textColor="#FFFFFF"/>
+
+            <RadioButton
+                android:id="@+id/p1_op3"
+                android:text="Moderado"
+                android:textColor="#FFFFFF"/>
+
+            <RadioButton
+                android:id="@+id/p1_op4"
+                android:text="Alto"
+                android:textColor="#FFFFFF"/>
+
+        </RadioGroup>
+
+        <!-- PERGUNTA 2 -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="2. Quanto estresse você sentiu durante o trabalho hoje?"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:background="@drawable/timeline_gradient2"
+            android:padding="16dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"/>
+
+        <RadioGroup
+            android:id="@+id/rgPergunta2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/p2_op1"
+                android:text="Nenhum estresse"
+                android:textColor="#FFFFFF"/>
+
+            <RadioButton
+                android:id="@+id/p2_op2"
+                android:text="Pouco estresse"
+                android:textColor="#FFFFFF"/>
+
+            <RadioButton
+                android:id="@+id/p2_op3"
+                android:text="Bastante estresse"
+                android:textColor="#FFFFFF"/>
+
+            <RadioButton
+                android:id="@+id/p2_op4"
+                android:text="Muito estresse"
+                android:textColor="#FFFFFF"/>
+
+        </RadioGroup>
+
+        <!-- PERGUNTA 3 -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="3. Você se sentiu sobrecarregado(a) pelas suas tarefas hoje?"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:background="@drawable/timeline_gradient2"
+            android:padding="16dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"/>
+
+        <RadioGroup
+            android:id="@+id/rgPergunta3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/p3_op1"
+                android:text="Nenhuma sobrecarga"
+                android:textColor="#FFFFFF"/>
+
+            <RadioButton
+                android:id="@+id/p3_op2"
+                android:text="Pouca sobrecarga"
+                android:textColor="#FFFFFF"/>
+
+            <RadioButton
+                android:id="@+id/p3_op3"
+                android:text="Bastante sobrecarga"
+                android:textColor="#FFFFFF"/>
+
+            <RadioButton
+                android:id="@+id/p3_op4"
+                android:text="Muita sobrecarga"
+                android:textColor="#FFFFFF"/>
+
+        </RadioGroup>
+
+        <!-- PERGUNTA 4 -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="4. Neste momento, você consegue se desligar mentalmente do trabalho?"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:padding="16dp"
+            android:background="@drawable/timeline_gradient2"
+            android:layout_marginTop="24dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"/>
+
+        <RadioGroup
+            android:id="@+id/rgPergunta4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/p4_op1"
+                android:text="Facilmente"
+                android:textColor="#FFFFFF"/>
+
+            <RadioButton
+                android:id="@+id/p4_op2"
+                android:text="Um pouco"
+                android:textColor="#FFFFFF"/>
+
+            <RadioButton
+                android:id="@+id/p4_op3"
+                android:text="Com dificuldade"
+                android:textColor="#FFFFFF"/>
+
+            <RadioButton
+                android:id="@+id/p4_op4"
+                android:text="Não consigo"
+                android:textColor="#FFFFFF"/>
+
+        </RadioGroup>
+
+        <!-- BOTÃO FINALIZAR -->
+
+        <Button
+            android:id="@+id/btnFinalizar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:text="Finalizar Avaliação"
+            android:backgroundTint="#1F2E43"
+            android:layout_marginTop="32dp"
+            android:layout_marginBottom="32dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

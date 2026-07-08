@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">ProjetoRH</string>
+
+    <string name="meu_historico">Meu Histórico</string>
+    <string name="semana">Semana</string>
+    <string name="mes">Mês</string>
+    <string name="trimestre">Trimestre</string>
+    <string name="picos_estresse">Picos de Estresse Recentes</string>
+    <string name="voltar">Voltar</string>
+</resources>
